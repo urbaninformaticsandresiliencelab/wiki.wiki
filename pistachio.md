@@ -20,9 +20,9 @@ Pistachio is the main lab computer for doing heavy computational work. It contai
 CentOS 7.5
 
 ### Languages, libraries, compilers, and frameworks
-* Python 2 and 3 with [SciPy Stack](https://www.scipy.org/stackspec.html), [Toblerity libraries](http://toblerity.org/), [GPU-enabled NumPy](http://www.cs.toronto.edu/~tijmen/gnumpy.html)
+* Python 2 and 3 with [SciPy Stack](https://www.scipy.org/stackspec.html), [scikit-learn](http://scikit-learn.org/stable/index.html), [Toblerity libraries](http://toblerity.org/), [StatsModels](https://www.statsmodels.org/stable/index.html), [PyFlux](https://pyflux.readthedocs.io/en/latest/), [GPU-enabled NumPy](http://www.cs.toronto.edu/~tijmen/gnumpy.html), [TensorFlow](https://www.tensorflow.org/), and [Keras](https://keras.io/)
 * PyPy
-* R
+* R with ggplot2
 * Scala
 * Lua 5.1 and LuaJIT
 * node.js
