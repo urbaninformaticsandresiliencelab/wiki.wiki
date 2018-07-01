@@ -1,5 +1,10 @@
 # Pistachio
 
+* [Specs](#specs)
+* [Available software](#available-software)
+
+## Specs
+
 | Attribute | Value |
 | --- | --- |
 | Model | Alienware Aurora R6 |
@@ -12,17 +17,19 @@
 ## Available software
 
 ### Languages, libraries, compilers, and frameworks
-* Python 2 and 3 with [SciPy Stack](https://www.scipy.org/stackspec.html), [Toblerity libraries](http://toblerity.org/), [GPU-enabled NumPy](http://www.cs.toronto.edu/~tijmen/gnumpy.html), and PyPy
+* Python 2 and 3 with [SciPy Stack](https://www.scipy.org/stackspec.html), [Toblerity libraries](http://toblerity.org/), [GPU-enabled NumPy](http://www.cs.toronto.edu/~tijmen/gnumpy.html)
+* PyPy
 * R
 * Scala
 * Lua 5.1 and LuaJIT
 * node.js
 * Apache Spark (with PySpark)
-* GCC 4.8.5 and Clang 3.4.2
+* GCC 4.8.5 and Clang 3.4.2 (with nvcc 9.2)
 
 ### Databases
 * PostgreSQL 10 with PostGIS
 * MongoDB 3.4.15
+* Redis 3.2.10
 
 ### Geospatial software
 * GDAL 1.11.4
