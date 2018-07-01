@@ -1,5 +1,3 @@
-# Pistachio
-
 Pistachio is the main lab computer for doing heavy computational work. It contains a fast CPU, GPU, and SSD, and has tools for quickly performing large computations like Apache Spark and GPU-enabled NumPy.
 
 * [Specs](#specs)
@@ -17,6 +15,9 @@ Pistachio is the main lab computer for doing heavy computational work. It contai
 | SSD | Samsung PM961 NVMe 512GB |
 
 ## Available software
+
+### Operating system
+CentOS 7.5
 
 ### Languages, libraries, compilers, and frameworks
 * Python 2 and 3 with [SciPy Stack](https://www.scipy.org/stackspec.html), [Toblerity libraries](http://toblerity.org/), [GPU-enabled NumPy](http://www.cs.toronto.edu/~tijmen/gnumpy.html)
