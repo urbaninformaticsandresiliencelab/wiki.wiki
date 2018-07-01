@@ -3,6 +3,26 @@
 | Attribute | Value |
 | --- | --- |
 | Model | Alienware Aurora R6 |
-| CPU | Intel Core i7-770k: 8 cores at 4.20GHz |
+| CPU | Intel Core i7-7700k: 8 cores @ 4.20GHz |
 | GPU | NVIDIA GeForce GTX 1080 |
 | RAM | Micron 16GB DDR4 x2 (64GB total) |
+| HDD | WD Blue 4TB @ 5400rpm |
+| SSD | Samsung PM961 NVMe 512GB |
+
+## Available software
+
+### Languages, libraries, compilers, and frameworks
+* Python 2 and 3 with [SciPy Stack](https://www.scipy.org/stackspec.html), [Toblerity libraries](http://toblerity.org/), [GPU-enabled NumPy](http://www.cs.toronto.edu/~tijmen/gnumpy.html), and PyPy
+* R
+* Scala
+* Lua 5.1 and LuaJIT
+* node.js
+* Apache Spark (with PySpark)
+* GCC 4.8.5 and Clang 3.4.2
+
+### Databases
+* PostgreSQL 10 with PostGIS
+* MongoDB 3.4.15
+
+### Geospatial software
+* GDAL 1.11.4

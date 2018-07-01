@@ -8,7 +8,7 @@ The UIRLab Network consists of a few computers and hard drives used by the [Urba
 
 The following computers are available for use:
 
-| Name | Cores | RAM | Swap | Purpose |
-| --- | --- | --- | --- | --- |
-| [Pistachio](pistachio) | 8 @ 4.20GHz | 32GB | 16GB | High-performance computing |
-| [Walnut](walnut) | 2 @ 1.60GHz | 3GB | 16GB | Long-term storage, scraping, lightweight computational tasks |
+| Name | Purpose |
+| --- | --- |
+| [Pistachio](pistachio) | High-performance computing |
+| [Walnut](walnut) | Long-term storage, scraping, lightweight computational tasks |
