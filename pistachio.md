@@ -20,7 +20,8 @@ Pistachio is the main lab computer for doing heavy computational work. It contai
 CentOS 7.5
 
 ### Languages, libraries, compilers, and frameworks
-* Python 2 and 3 with [SciPy Stack](https://www.scipy.org/stackspec.html), [scikit-learn](http://scikit-learn.org/stable/index.html), [Toblerity libraries](http://toblerity.org/), [StatsModels](https://www.statsmodels.org/stable/index.html), [PyFlux](https://pyflux.readthedocs.io/en/latest/), [GPU-enabled NumPy](http://www.cs.toronto.edu/~tijmen/gnumpy.html), [TensorFlow](https://www.tensorflow.org/), and [Keras](https://keras.io/)
+* Python 2 and 3 with [SciPy Stack](https://www.scipy.org/stackspec.html), [scikit-learn](http://scikit-learn.org/stable/index.html), [Toblerity libraries](http://toblerity.org/), [StatsModels](https://www.statsmodels.org/stable/index.html), [PyFlux](https://pyflux.readthedocs.io/en/latest/), [NLTK](https://www.nltk.org/), [Gensim](https://radimrehurek.com/gensim/), [GPU-enabled NumPy](http://www.cs.toronto.edu/~tijmen/gnumpy.html), [Blaze](https://blaze.readthedocs.io/en/latest/index.html), [Dask](https://dask.readthedocs.io/en/latest/), [Theano](http://deeplearning.net/software/theano/), [TensorFlow](https://www.tensorflow.org/), and [Keras](https://keras.io/)
+* Python 3 only: [rpy2](https://rpy2.bitbucket.io/)
 * PyPy
 * R with ggplot2
 * Scala
