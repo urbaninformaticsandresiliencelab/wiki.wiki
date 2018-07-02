@@ -26,6 +26,7 @@ CentOS 7.5
 * R with ggplot2
 * Scala
 * Lua 5.1 and LuaJIT
+* Julia 0.6.2
 * node.js
 * Apache Spark (with PySpark)
 * GCC 4.8.5 and Clang 3.4.2 (with nvcc 9.2)
